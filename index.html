@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zamonaviy Veb-Sayt</title>
+    <!-- CSS faylni ulash -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigatsiya -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">MeningSaytim</a>
+            <ul class="nav-links">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero bo'limi -->
+    <section class="hero" id="home">
+        <h1>Kelajakdagi g'oyalaringizni biz bilan yarating</h1>
+        <p>Biznesingiz uchun tezkor, zamonaviy va barcha qurilmalarga moslashuvchan veb-yechimlar.</p>
+        <a href="#contact" class="btn">Bog'lanish</a>
+    </section>
+
+    <!-- Biz haqimizda -->
+    <section id="about">
+        <h2 class="section-title">Biz haqimizda</h2>
+        <p class="about-text">
+            Bizning jamoamiz sifatli va foydalanuvchilar uchun qulay raqamli mahsulotlar yaratishga ixtisoslashgan. 
+            Har bir loyihaga individual yondashib, eng so'nggi texnologiyalardan foydalanamiz.
+        </p>
+    </section>
+
+    <!-- Xizmatlar -->
+    <section id="services">
+        <h2 class="section-title">Xizmatlarimiz</h2>
+        <div class="services-grid">
+            <div class="card">
+                <h3>Veb-dizayn</h3>
+                <p>Zamonaviy, chiroyli va foydalanuvchi uchun qulay interfeyslar dizayni.</p>
+            </div>
+            <div class="card">
+                <h3>Veb-dasturlash</h3>
+                <p>Tezkor, xavfsiz va barcha ekranlarga moslashuvchan saytlarni ishlab chiqish.</p>
+            </div>
+            <div class="card">
+                <h3>Qo'llab-quvvatlash</h3>
+                <p>Saytingizning uzluksiz ishlashini ta'minlash va doimiy texnik yordam.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa -->
+    <section id="contact">
+        <h2 class="section-title">Biz bilan bog'laning</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Ismingiz</label>
+                <input type="text" id="name" placeholder="Ismingizni kiriting" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email manzilingiz</label>
+                <input type="email" id="email" placeholder="misol@mail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Xabaringiz</label>
+                <textarea id="message" rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Yuborish</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MeningSaytim. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
